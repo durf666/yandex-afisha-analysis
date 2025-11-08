@@ -1,0 +1,24 @@
+# Core data analysis
+pandas==2.3.3
+numpy==2.3.4
+
+# Database
+sqlalchemy==2.0.44
+psycopg2-binary==2.9.11
+
+# Visualization
+matplotlib==3.9.3
+seaborn==0.13.2
+
+# Statistical analysis
+scipy==1.14.1
+
+# Correlation analysis
+phik==0.12.4
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Jupyter
+jupyter==1.1.1
+ipykernel==6.29.5
